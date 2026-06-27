@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricomida</title>
+
+    <meta name="author" content="Sebastian Aguirre">
+    <meta name="description" content="Desafio Ricomida">
+    <meta name="keywords" content="Ricomida, desafio, comida, recetas">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;700&family=Lobster&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand logo-navbar" href="#">Ricomida</a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarRicomida" aria-controls="navbarRicomida" aria-expanded="false" aria-label="Abrir menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarRicomida">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#recetas">Recetas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="container">
+        <div class="row pt-5">
+            <div class="col-12 col-md-6">
+                <img src="assets/img/principal.jpg" class="img-fluid" alt="Pizza estilo Chicago">
+            </div>
+
+            <div class="col-12 col-md-6 pt-4 pt-md-0">
+                <h1 class="font-weight-bold">PIZZA AL ESTILO CHICAGO CON ESPINACAS Y CHAMPIñONES</h1>
+                <hr>
+                <h5 class="font-weight-bold">110 MIN / 6 A 8 PORCIONES</h5>
+
+                <div class="mt-4">
+                    <button id="enviarCorreo" type="button" class="btn btn-outline-secondary mr-2" data-toggle="tooltip" data-placement="bottom" title="Presiona para enviar a tu correo">
+                        Enviar por correo
+                    </button>
+
+                    <button type="button" class="btn btn-outline-secondary">
+                        Añadir a favoritos
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="container d-none d-md-block my-5">
+        <div id="carouselRicomida" class="carousel slide" data-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-target="#carouselRicomida" data-slide-to="0" class="active"></li>
+                <li data-target="#carouselRicomida" data-slide-to="1"></li>
+            </ol>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="row">
+                        <div class="col-3">
+                            <img src="assets/img/slider-1.png" class="d-block w-100" alt="Receta 1">
+                        </div>
+                        <div class="col-3">
+                            <img src="assets/img/slider-2.png" class="d-block w-100" alt="Receta 2">
+                        </div>
+                        <div class="col-3">
+                            <img src="assets/img/slider-3.png" class="d-block w-100" alt="Receta 3">
+                        </div>
+                        <div class="col-3">
+                            <img src="assets/img/slider-4.png" class="d-block w-100" alt="Receta 4">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="row">
+                        <div class="col-3">
+                            <img src="assets/img/slider-5.png" class="d-block w-100" alt="Receta 5">
+                        </div>
+                        <div class="col-3">
+                            <img src="assets/img/slider-6.png" class="d-block w-100" alt="Receta 6">
+                        </div>
+                        <div class="col-3">
+                            <img src="assets/img/slider-7.png" class="d-block w-100" alt="Receta 7">
+                        </div>
+                        <div class="col-3">
+                            <img src="assets/img/slider-8.png" class="d-block w-100" alt="Receta 8">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <hr>
+        <div class="row py-4">
+            <div class="col-12 col-md-6">
+                <h4 class="titulo-receta font-weight-bold">INGREDIENTES</h4>
+                <p>Masa</p>
+                <ul>
+                    <li>20 gr de levadura seca instantanea</li>
+                    <li>1 cucharadita de azucar</li>
+                    <li>500 ml de agua tibia</li>
+                    <li>100 ml de aceite vegetal</li>
+                    <li>4 cucharadas de aceite de oliva</li>
+                    <li>65 gr de harina de maiz fina</li>
+                    <li>2 cucharaditas de sal</li>
+                    <li>625 gr de harina</li>
+                </ul>
+
+                <p>Salsa</p>
+                <ul>
+                    <li>5 cucharadas de aceite de oliva</li>
+                    <li>1/2 cebolla picada en cubos finos</li>
+                    <li>2 cucharadas de oregano</li>
+                    <li>1 cucharadita de sal</li>
+                    <li>3 dientes de ajo picados</li>
+                    <li>800 gr de tomate en conserva</li>
+                    <li>2 cucharaditas de azucar</li>
+                </ul>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <h4 class="titulo-receta font-weight-bold">PREPARACIÓN</h4>
+                <ol>
+                    <li>En un bowl mezclar la levadura, el azucar y el agua tibia. Dejar reposar 15 minutos.</li>
+                    <li>Agregar el aceite, la harina de maiz, la sal y la harina. Mezclar hasta formar una masa.</li>
+                    <li>Amasar por 10 minutos y dejar reposar en un lugar tibio hasta que doble su volumen.</li>
+                    <li>Preparar la salsa calentando aceite de oliva, cebolla, ajo, oregano, sal, tomate y azucar.</li>
+                    <li>Estirar la masa y ponerla en un molde alto aceitado.</li>
+                    <li>Rellenar con queso, espinacas, champiÑones y salsa de tomate.</li>
+                    <li>Hornear a 220 grados por 35 a 40 minutos, hasta que la masa este dorada.</li>
+                </ol>
+            </div>
+        </div>
+    </main>
+
+    <section id="recetas" class="container py-5">
+        <hr>
+        <h2 class="text-center font-weight-bold my-5">RECETAS RELACIONADAS</h2>
+
+        <div class="card-deck">
+            <div class="card">
+                <img src="assets/img/recipe-card-1.png" class="card-img-top" alt="Panqueques con manjar">
+                <div class="card-body">
+                    <h5 class="card-title font-weight-bold">PANQUEQUES CON MANJAR</h5>
+                    <p class="card-text contenido-card">Una receta dulce y simple para compartir en familia durante la once.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="assets/img/recipe-card-2.png" class="card-img-top" alt="Tiramisu">
+                <div class="card-body">
+                    <h5 class="card-title font-weight-bold">TIRAMISU</h5>
+                    <p class="card-text contenido-card">Postre italiano preparado con cafe, queso mascarpone y cacao.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="assets/img/recipe-card-3.png" class="card-img-top" alt="Plateada">
+                <div class="card-body">
+                    <h5 class="card-title font-weight-bold">PLATEADA</h5>
+                    <p class="card-text contenido-card">Preparacion chilena ideal para servir con papas doradas o arroz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="suscripcion text-center text-white py-5">
+        <div class="container">
+            <h2 class="font-weight-bold">SUSCRÍBETE EN NUESTRO NEWSLETTER</h2>
+            <p>y obtén las mejores recetas que tenemos en Ricomida</p>
+            <button type="button" class="btn btn-outline-light px-5">Empezar</button>
+        </div>
+    </section>
+
+    <footer class="text-center text-white py-4">
+        <p class="logo-footer mb-0">Ricomida</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

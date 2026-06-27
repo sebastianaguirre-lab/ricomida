@@ -1,0 +1,117 @@
+body {
+    font-family: 'Cabin', sans-serif;
+    color: #373a3c;
+    padding-top: 90px;
+    overflow-x: hidden;
+}
+
+/* Cambio de color del navbar */
+.navbar {
+    background-color: #373a3c;
+}
+
+.logo-navbar {
+    font-family: 'Lobster', cursive;
+    font-size: 37px;
+    font-weight: 400;
+}
+
+.nav-link {
+    color: #fff;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+hr {
+    border-top: 1px solid #000;
+}
+
+/* Estilos para los botones principales */
+.btn-outline-secondary {
+    color: #373a3c;
+    border-color: #dddddd;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #dddddd;
+    color: #373a3c;
+}
+
+.titulo-receta {
+    text-decoration: underline;
+    text-underline-offset: 10px;
+}
+
+.carousel-indicators {
+    bottom: -45px;
+}
+
+.carousel-indicators li {
+    background-color: #373a3c;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.card-title {
+    cursor: pointer;
+}
+
+.suscripcion {
+    background-color: #dc3545;
+}
+
+footer {
+    background-color: #373a3c;
+}
+
+.logo-footer {
+    font-family: 'Lobster', cursive;
+    font-size: 37px;
+}
+
+@media (max-width: 767px) {
+    .container {
+        max-width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .row {
+        display: block;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .col-12,
+    .col-md-6 {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    h1 {
+        font-size: 25px;
+        text-align: center;
+        overflow-wrap: break-word;
+    }
+
+    h2 {
+        font-size: 26px;
+        overflow-wrap: break-word;
+    }
+
+    header h5,
+    header .mt-4 {
+        text-align: center;
+    }
+
+    ol {
+        padding-left: 22px;
+    }
+
+    .card {
+        margin-bottom: 25px;
+    }
+}
